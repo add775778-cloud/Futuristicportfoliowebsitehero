@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { FloatingParticles } from "./FloatingParticles";
 import { GlowButton } from "./GlowButton";
-import profileImage from "figma:asset/72e6c6a92c7c056b997a415032dd7568f14b54de.png";
+import profileImage from "../../assets/72e6c6a92c7c056b997a415032dd7568f14b54de.png";
 
 export function Hero() {
   return (
